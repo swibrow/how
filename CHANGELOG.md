@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.0.1](https://github.com/swibrow/how/compare/v3.0.0...v3.0.1) (2026-12-05)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/charmbracelet/lipgloss to v1.1.1 ([#33](https://github.com/swibrow/how/issues/33)) ([c0ffa29](https://github.com/swibrow/how/commit/c0ffa294c8f60b4aae98400ce00a5c609e27b9c4))
+
 ## [3.0.0](https://github.com/swibrow/how/compare/v2.1.0...v3.0.0) (2026-09-30)
 
 
